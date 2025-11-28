@@ -1,0 +1,14 @@
+# 1. Initialize git
+git init
+
+# 2. Check status (optional verification)
+git status
+
+# 3. Add files
+git add .
+
+# 4. Commit with a clear message
+git commit -m "chore: initial scaffold - README and requirements"
+
+# 5. Create main branch (ensure branch is main)
+git branch -M main
