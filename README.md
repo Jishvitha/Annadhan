@@ -1,105 +1,107 @@
-INTRODUCTION
+# Annadhan – Food Donation Platform
 
-Annadhan is a simple food donation workflow that connects donors, NGOs, and volunteers.
+Annadhan is a simple food donation workflow that connects donors, NGOs, and volunteers.  
 Its main goal is to reduce food waste and make the donation process faster, easier, and more organized.
 
-1. Problem Statement
+---
 
-Every day, in homes, restaurants, and events, a lot of food gets wasted even though it is still good to eat.
+## 1. Introduction
+
+Annadhan aims to ensure that extra food is not wasted and reaches people who truly need it.
+
+---
+
+## 2. Problem Statement
+
+Every day, in homes, restaurants, and events, a lot of food gets wasted even though it is still good to eat.  
 At the same time, many people struggle for basic meals.
 
-Right now, there is no easy way for someone to quickly inform nearby NGOs that extra food is available for donation.
+Right now, there is *no easy way* for someone to quickly inform nearby NGOs that extra food is available for donation.
 
-2. Solution Overview
+---
+
+## 3. Solution Overview
 
 Annadhan provides a straightforward process:
 
-2.1. Donor uploads food details
-2.2. Nearby NGOs can view the listing
-2.3. Volunteers receive a pickup alert
-2.4. Food is safely delivered
+1. *Donor uploads food details*  
+2. *Nearby NGOs can view the listing*  
+3. *Volunteers receive a pickup alert*  
+4. *Food is safely delivered*
 
 Real-time updates make the process quick and transparent.
 
-3. Key Features (MVP)
-3.1. Donor
+---
 
-Add food listing with quantity and photo
-Set pickup time
-Check donation status
+## 4. Key Features (MVP)
 
-3.2. NGO / Community Kitchen
+### 4.1 Donor
+- Add food listing with quantity and photo  
+- Set pickup time  
+- Check donation status  
 
-View donations nearby
-Request pickup
-Track volunteer updates
+### 4.2 NGO / Community Kitchen
+- View donations nearby  
+- Request pickup  
+- Track volunteer updates  
 
-3.3. Volunteer
+### 4.3 Volunteer
+- Accept pickup tasks  
+- Use map for directions  
+- Mark delivery done  
 
-Accept pickup tasks
-Use map for directions
-Mark delivery done
+### 4.4 Admin
+- Verify NGOs  
+- Handle reports  
+- Basic analytics  
 
-3.4. Admin
+---
 
-Verify NGOs
-Handle reports
-Basic analytics
+## 5. Basic User Flow
 
-4. User Flow
+*Donor → NGO → Volunteer → Delivery*
 
-Donor → NGO → Volunteer → Delivery
+1. Donor creates listing  
+2. NGO requests the donation  
+3. Volunteer accepts the task  
+4. Food is picked up  
+5. Delivery is confirmed  
 
-Donor posts food
-NGO requests it
-Volunteer picks it up
-Food is delivered
+---
 
-5. UI / Screens (Planned)
+## 6. Planned Tech Stack
 
-Splash screen
-Donor page
-NGO dashboard
-Volunteer jobs list
-Map screen
-Profile / history pages
+### Frontend  
+- Flutter (Preferred)  
+- React Native (Optional)
 
-6. Tech Stack (Planned)
+### Backend  
+- Node.js + Express  
+- OR Django / Flask (alternative)
 
-Frontend:
-    Flutter / React Native
+### Database  
+- Firebase  
+- PostgreSQL  
 
-Backend:
-    Node.js or Python (Flask/Django)
+### Integrations
+- Google Maps  
+- Firebase Auth  
+- Twilio SMS  
 
-Database:
-    Firebase / PostgreSQL
+---
 
-Integrations:
-    Google Maps
-    Firebase Auth
-    SMS / Notifications
+## 7. Future Enhancements
 
-7. Requirements (Short)
+- Multi-language support  
+- Voice-enabled donation  
+- AI-based NGO matching  
+- Donation tracking  
+- Hygiene rating system  
+- NGO analytics dashboard  
 
-Donor uploads food
-NGO accepts
-Volunteer picks up
-Real-time updates
-Map integration
-Admin verification
+---
 
-8. Future Enhancements
-
-Multiple Indian languages
-Voice-based donation posting
-Smart matching system
-Live tracking
-Food hygiene rating
-NGO analytics
-
-9. Author
-
-Chiruvella Jishvitha
-B.Tech CSE
-Intrested in solving real-life problems and exploring technology that creates social impact.
+## 8. Author
+*Jishvitha*  
+B.Tech CSE  
+Passionate about building meaningful ideas.
