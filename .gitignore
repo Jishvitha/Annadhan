@@ -1,14 +1,22 @@
-# 1. Initialize git
-git init
+# Ignore system files
+.DS_Store
+Thumbs.db
 
-# 2. Check status (optional verification)
-git status
+# Ignore node/npm folders (if you use backend later)
+node_modules/
 
-# 3. Add files
-git add .
+# Ignore build folders (Flutter / React Native)
+build/
+dist/
 
-# 4. Commit with a clear message
-git commit -m "chore: initial scaffold - README and requirements"
+# Ignore environment / secret keys
+.env
+.env.local
+.env.production
 
-# 5. Create main branch (ensure branch is main)
-git branch -M main
+# Ignore temporary files
+*.log
+*.tmp
+
+# Ignore VS Code settings
+.vscode/
