@@ -44,11 +44,23 @@ Display 3 steps:
 2. NGO/volunteer accepts request
 3. Food is collected and distributed
 
+**Our Commitment to Food Safety and Quality Section**
+- Display a realistic photo of volunteers serving rice and curry to poor children at a community food donation camp in India
+- Photo details: stainless steel plates, volunteers wearing white caps and NGO t-shirts, outdoor setting, natural sunlight, documentary photography style, humanitarian atmosphere, high resolution, realistic faces
+
 **Footer**
 - Contact details
 - Social links
 
 ### 3.2 Authentication System
+
+**Login Page**
+- Users must log in before donating food
+- Login fields:
+  - Email or phone number
+  - Password
+- Login button
+- Links to signup pages for donors and NGOs/volunteers
 
 **Donor Signup**
 - Name

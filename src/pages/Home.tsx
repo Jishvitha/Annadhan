@@ -93,8 +93,8 @@ const Home: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl h-[400px]">
               <img 
-                src="https://miaoda-site-img.s3cdn.medo.dev/images/KLing_1a0926fc-c0ee-4079-b356-003cd02d9202.jpg" 
-                alt="Indian NGO volunteers in white uniforms serving food to children outdoor" 
+                src="https://miaoda-site-img.s3cdn.medo.dev/images/KLing_6fe31b45-2f36-4788-b5aa-f5ee39ca32cb.jpg" 
+                alt="Volunteers serving rice and curry to children at community food donation camp in India" 
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-secondary/10"></div>
