@@ -52,7 +52,7 @@ Display 3 steps:
 
 **Donor Signup**
 - Name
-- Phone number (OTP verification)
+- Phone number with +91 country code (OTP verification using fixed OTP: 123456)
 - Email
 - Password
 - Address
@@ -60,7 +60,7 @@ Display 3 steps:
 **NGO / Volunteer Signup**
 - Organization name
 - NGO registration ID
-- Phone number (OTP verification)
+- Phone number with +91 country code (OTP verification using fixed OTP: 123456)
 - Email
 - Address
 - Upload verification document
